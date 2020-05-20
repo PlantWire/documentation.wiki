@@ -65,7 +65,7 @@ MAX_AMOUNT_OF_MEASUREMENTS_PER_SENSOR_TO_DISPLAY=15
 Within this file you may adjust the options to fit your needs.
 
 # Options
-Custom options specific to pwire are listet here. For laravel options see the [Laravel Documentation](https://laravel.com).
+Custom options specific to pwire are listed here. For laravel options see the [Laravel Documentation](https://laravel.com).
 
 | Key                                              | Default                          | Description                                                                                 |
 |--------------------------------------------------|----------------------------------|---------------------------------------------------------------------------------------------|
