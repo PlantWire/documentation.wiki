@@ -4,4 +4,4 @@ Welcome to the documentation of the pWire infrastructure.
 ## Getting started
 [Install base-station](Install-base-station)
 
-[Install sensor]()
+[Install sensor](Install-sensor)
