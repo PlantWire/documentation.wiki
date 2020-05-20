@@ -1,0 +1,1 @@
+The sensor has to be installed with the help of `arduino-cli`.
