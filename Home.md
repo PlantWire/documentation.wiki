@@ -1,1 +1,4 @@
-Welcome to the documentation wiki!
+#pWire
+## Getting started
+Install base-station
+Install sensor
