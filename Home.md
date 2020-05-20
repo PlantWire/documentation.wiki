@@ -5,3 +5,5 @@ Welcome to the documentation of the pWire infrastructure.
 [Install base-station](Install-base-station)
 
 [Install sensor](Install-sensor)
+
+[Configure server](Configure-pwire-server)
