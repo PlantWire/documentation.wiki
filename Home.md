@@ -3,7 +3,7 @@
 Welcome to the documentation of the pWire infrastructure.
 ## Getting started
 ### Installation
-[Install base-station](Install-base-station)
+[Install with installer](Install-with-installer)
 
 [Install sensor](Install-sensor)
 
