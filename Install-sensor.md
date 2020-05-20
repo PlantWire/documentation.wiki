@@ -4,7 +4,7 @@
 # Step by step
 1. Clone the sensor repository: `git clone https://github.com/PlantWire/humidity-sensor`
 2. Change directory: `cd humidity-sensor`
-3. Install arduino-cli and dependencies: `make prepare`
-4. Build the sensor code: `make build_prod`
+3. Install arduino-cli and dependencies: `sudo make prepare`
+4. Build the sensor code: `sudo make build_prod`
 5. Connect the sensor to the pc via USB
-6. Upload the code to the sensor: `make upload_prod PORT=/dev/ttyUSB0` -> The port has to be adjusted to the one the sensor is connected on.
+6. Upload the code to the sensor: `sudo make upload_prod PORT=/dev/ttyUSB0` -> The port has to be adjusted to the one the sensor is connected on.
