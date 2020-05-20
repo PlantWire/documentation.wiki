@@ -1,6 +1,6 @@
 It is recommended to install the base-station via installer. But to get a more distributed solution it is possible to install the server as a standalone service.
 
-# Prerequisites
+# Requirements
 - A working Apache/Nginx with php 7.3 or newer installed. For more details refer to the [Laravel Documentation](https://laravel.com)
 - A supported Database server installed [see Laravel Documentation](https://laravel.com)
 - A working Redis install
