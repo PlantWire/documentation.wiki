@@ -8,7 +8,7 @@ It is recommended to install the base-station via installer. But to get a more d
 
 # Step by step
 
-- Download the pWire frontend release from its repository inside a folder on your targetmachine.
+- Download the pWire frontend release from its repository inside a folder on your target machine.
 - Configure your webserver to point to `/public` inside your folder.
 - Copy the `./.env.example` file to './.env' and change the values according to your setup.
 - Inside the frontend folder run the `npm install && npm run build` command
