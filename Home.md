@@ -13,3 +13,5 @@ Welcome to the documentation of the pWire infrastructure.
 
 ### Configuration
 [Configure server](Configure-server)
+
+[Configure-frontend](Configure-frontend)
