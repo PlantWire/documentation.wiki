@@ -1,1 +1,10 @@
-The sensor has to be installed with the help of `arduino-cli`.
+# Limitations
+* Due to heavy hardware dependencies the sensor only works on a Wemos D1 mini
+
+# Step by step
+1. Clone the sensor repository: `git clone https://github.com/PlantWire/humidity-sensor`
+2. Change directory: `cd humidity-sensor`
+3. Install arduino-cli and dependencies: `make prepare`
+4. Build the sensor code: `make build_prod`
+5. Connect the sensor to the pc via USB
+6. Upload the code to the sensor: `make upload_prod PORT=/dev/ttyUSB0` -> The port has to be adjusted to the one the sensor is connected on.
