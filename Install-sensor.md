@@ -1,5 +1,6 @@
 # Limitations
 * Due to heavy hardware dependencies the sensor only works on a Wemos D1 mini
+* Currently the make setup only supports linux operating systems
 
 # Step by step
 1. Clone the sensor repository: `git clone https://github.com/PlantWire/humidity-sensor`
